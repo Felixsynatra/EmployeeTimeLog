@@ -1,0 +1,14 @@
+D:\DOWNLOADS\IPT\obj\Debug\net10.0\IPT.GeneratedMSBuildEditorConfig.editorconfig
+D:\DOWNLOADS\IPT\obj\Debug\net10.0\IPT.AssemblyInfoInputs.cache
+D:\DOWNLOADS\IPT\obj\Debug\net10.0\IPT.AssemblyInfo.cs
+D:\DOWNLOADS\IPT\obj\Debug\net10.0\IPT.csproj.CoreCompileInputs.cache
+D:\DOWNLOADS\IPT\bin\Debug\net10.0\IPT.exe
+D:\DOWNLOADS\IPT\bin\Debug\net10.0\IPT.deps.json
+D:\DOWNLOADS\IPT\bin\Debug\net10.0\IPT.runtimeconfig.json
+D:\DOWNLOADS\IPT\bin\Debug\net10.0\IPT.dll
+D:\DOWNLOADS\IPT\bin\Debug\net10.0\IPT.pdb
+D:\DOWNLOADS\IPT\obj\Debug\net10.0\IPT.dll
+D:\DOWNLOADS\IPT\obj\Debug\net10.0\refint\IPT.dll
+D:\DOWNLOADS\IPT\obj\Debug\net10.0\IPT.pdb
+D:\DOWNLOADS\IPT\obj\Debug\net10.0\IPT.genruntimeconfig.cache
+D:\DOWNLOADS\IPT\obj\Debug\net10.0\ref\IPT.dll
